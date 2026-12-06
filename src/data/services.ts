@@ -45,28 +45,7 @@ export const services: Service[] = [
       "Document preparation",
     ],
   },
-  {
-    id: "national-id",
-    icon: "CreditCard",
-    titleAm: "የብሔራዊ መታወቂያ አገልግሎት",
-    titleEn: "National ID Services",
-    descriptionAm:
-      "ብሔራዊ መታወቂያ ምዝገባ፣ ማደስ እና ሰነዶችን ማዘጋጀት ቀላልና ፈጣን አድርገናል።",
-    descriptionEn:
-      "National ID registration, renewal, and document preparation — made simple and fast.",
-    detailsAm: [
-      "ብሔራዊ መታወቂያ ምዝገባ",
-      "ማደስ ድጋፍ",
-      "ሰነዶች ዝግጅት",
-      "ሂደቶች ክትትል",
-    ],
-    detailsEn: [
-      "National ID registration",
-      "Renewal assistance",
-      "Document preparation",
-      "Process follow-up",
-    ],
-  },
+
   {
     id: "business-registration",
     icon: "Building2",
@@ -111,26 +90,5 @@ export const services: Service[] = [
       "Process follow-up",
     ],
   },
-  {
-    id: "stationery",
-    icon: "Printer",
-    titleAm: "የጽሕፈት መሳሪያዎች",
-    titleEn: "Stationery Services",
-    descriptionAm:
-      "ሰነዶች ማተም፣ ፎቶ ኮፒ፣ ስካን፣ ላሚኔሽን እና ሌሎች የጽሕፈት አገልግሎቶች ተዘጋጅተዋል።",
-    descriptionEn:
-      "Printing, photocopying, scanning, lamination, and other stationery services available.",
-    detailsAm: [
-      "ሰነዶች ማተም",
-      "ፎቶ ኮፒ",
-      "ስካን",
-      "ላሚኔሽን",
-    ],
-    detailsEn: [
-      "Document printing",
-      "Photocopying",
-      "Scanning",
-      "Lamination",
-    ],
-  },
+
 ];

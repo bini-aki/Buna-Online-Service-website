@@ -10,7 +10,7 @@ const featureIcons = [Zap, HeadphonesIcon, Layers, CheckCircle2];
 const featureData = {
   am: [
     { title: "ቀላል ተደራሽነት", desc: "ከቴሌግራም ወይም ስልክ ያነጋግሩን — ምንም ጭካኔ የለም።", color: "#2457D6" },
-    { title: "የደንበኛ ድጋፍ", desc: "ቡቅን ቡቅን ተዘጋጅተን ሁሌ ለእርስዎ ድጋፍ ዝግጁ ነን።", color: "#D6A84F" },
+    { title: "የደንበኛ ድጋፍ", desc: "በቴሌግራም ተዘጋጅተን እንጠብቃልን ሁሌ ለእርስዎ ድጋፍ ዝግጁ ነን።", color: "#D6A84F" },
     { title: "ምቹ አገልግሎቶች", desc: "ሁሉም ሂደቶች ቀለልና ፈጣን ሆነው ተዘጋጅተዋል።", color: "#6F432C" },
     { title: "ብዙ አገልግሎቶች", desc: "ሁሉንም ፍላጎቶችዎን በአንድ ቦታ ያሟሉ።", color: "#101B35" },
   ],

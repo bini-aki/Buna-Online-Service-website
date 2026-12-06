@@ -6,9 +6,9 @@ import { Phone, Copy, Check, ExternalLink, MapPin } from "lucide-react";
 import { useLanguage } from "@/context/LanguageContext";
 
 const phones = [
-  { number: "0993642634", display: "0993 642 634" },
-  { number: "0933889672", display: "0933 889 672" },
-  { number: "+251931438712", display: "+251 931 438 712" },
+  { number: "0993642634", display: "+ 251 931 438 712" },
+  { number: "0933889672", display: "+251 993642634" },
+  { number: "+251931438712", display: "+251 933889672" },
 ];
 
 export default function ContactSection() {
